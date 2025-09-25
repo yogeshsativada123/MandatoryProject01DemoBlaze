@@ -1,0 +1,7 @@
+key,value
+baseUrl,https://www.demoblaze.com/
+timeout,30000
+headless,false
+slowMo,100
+viewportWidth,1280
+viewportHeight,720

@@ -1,0 +1,38 @@
+{
+  "users": {
+    "validUser": {
+      "username": "testuser_${TIMESTAMP}",
+      "password": "Test123"
+    },
+    "existingUser": {
+      "username": "Yogesh_01",
+      "password": "Password_01"
+    }
+  },
+  "contact": {
+    "contactEmail": "testing@example.com",
+    "contactName": "Test User",
+    "message": "Facing issue while placing order"
+  },
+  "order": {
+    "name": "Yogesh",
+    "country": "India",
+    "city": "Hyderbad",
+    "creditCard": "4111111111111111",
+    "month": "09",
+    "year": "2025"
+  },
+  "products": {
+    "laptopCategory": "Laptops",
+    "monitorCategory": "Monitors",
+    "requiredProduct": "Sony vaio i5",
+    "expectedProduct": "MacBook Pro"
+  },
+  "messages": {
+    "signUpSuccess": "Sign up successful.",
+    "loginSuccess": "Welcome",
+    "contactSuccess": "Thanks for the message!!",
+    "productAdded": "Product added.",
+    "purchaseSuccess": "Thank you for your purchase!"
+  }
+}

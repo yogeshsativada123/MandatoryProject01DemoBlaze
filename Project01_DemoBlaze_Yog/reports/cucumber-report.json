@@ -1,0 +1,1008 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-sign-up;user-regression-in-demoblaze-application",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "User regression in Demoblaze application",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 212289800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1908312899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User signs up with username and password",
+            "match": {
+              "location": "step-definitions\\signup.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2925410199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "User should see success message in popup",
+            "match": {
+              "location": "step-definitions\\signup.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5453700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 142718500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 3
+          },
+          {
+            "name": "@yogesh",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-sign-up",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Sign Up",
+    "tags": [],
+    "uri": "features\\1_DemoblazeSignup.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-login;verify-user-able-to-login-successful-in-demoblaze-application",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Verify user able to login successful in Demoblaze application",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 338466700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2083396999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1289307100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2522952199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "User verify user name after successful login",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3081709199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 81999299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 3
+          },
+          {
+            "name": "@yogesh",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Login",
+    "tags": [],
+    "uri": "features\\2_DemoblazeLogin.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "contact-form;verify-user-able-submit-contact-form-in-demoblaze-application",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "verify user able Submit contact form in Demoblaze application",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 301917299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1417623299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1390407899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2453699699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User clicks on contact button",
+            "match": {
+              "location": "step-definitions\\contact.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1271041399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User fills contact form with valid data",
+            "match": {
+              "location": "step-definitions\\contact.steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1507186999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "User clicks on send message button",
+            "match": {
+              "location": "step-definitions\\contact.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2670800200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 85648300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 3
+          },
+          {
+            "name": "@yogesh",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "contact-form",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Contact Form",
+    "tags": [],
+    "uri": "features\\3_Demoblazecontact.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "about-us;user-verify-about-us-modal-functionality",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "user verify About us modal functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 290830500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1539123200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1295859499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2498187799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User clicks on about us button",
+            "match": {
+              "location": "step-definitions\\aboutUs.steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1231627599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User plays and closes the video",
+            "match": {
+              "location": "step-definitions\\aboutUs.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1335117300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 112550400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 3
+          },
+          {
+            "name": "@yogesh",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "about-us",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "About Us",
+    "tags": [],
+    "uri": "features\\4_Demoblazeaboutus.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "product-search-and-cart-functionality;verify-user-able-to-search-and-select-laptop-product",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "verify user able to Search and select laptop product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 334562699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1367473599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1370870000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2486576300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User clicks on Laptops category",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2256341200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User views all product names and prints them",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92668700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User clicks on required product name",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2547438399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "User should see correct product name and description on product page",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62855800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 117853900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 3
+          },
+          {
+            "name": "@yogesh",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "product-search-and-cart-functionality;verify-user-able-to-add-laptop-product-to-cart",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "verify user able to Add laptop product to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 198174699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1255325899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1348024600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2492079700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "User clicks on Laptops category",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2223390000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "User views all product names and prints them",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91586200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "User clicks on required product name",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2523301099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "User should see correct product name and description on product page",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 68361100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "User clicks on add to cart button",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2208660400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 114311600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 13
+          },
+          {
+            "name": "@yogesh",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "product-search-and-cart-functionality;verify-user-able-to-delete-laptop-product-from-cart",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "verify user able to Delete laptop product from cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 271431499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 26,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1193656599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1367987500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2497072000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "User clicks on Laptops category",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2219172399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "User views all product names and prints them",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75088099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "User clicks on required product name",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2587705199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "User should see correct product name and description on product page",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60160799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "User clicks on add to cart button",
+            "match": {
+              "location": "step-definitions\\productSearch.steps.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2189898000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "User clicks on cart button",
+            "match": {
+              "location": "step-definitions\\deletingProduct.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3554693399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 35,
+            "name": "User verifies product name in cart page",
+            "match": {
+              "location": "step-definitions\\deletingProduct.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 82701699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 36,
+            "name": "User clicks on delete button",
+            "match": {
+              "location": "step-definitions\\deletingProduct.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 180910700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 125252099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 24
+          },
+          {
+            "name": "@yogesh",
+            "line": 24
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "product-search-and-cart-functionality;verify-user-able-see-next-and-previous-navigation-button-in-bottom-of-page-in-demoblaze-appliacation",
+        "keyword": "Scenario",
+        "line": 39,
+        "name": "Verify user able see next and previous navigation button in bottom of page in Demoblaze appliacation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 327785399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 40,
+            "name": "User navigates to Demoblaze homepage",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1532008000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "User clicks on login button in home page",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1277649999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "User enters existing user name and password",
+            "match": {
+              "location": "step-definitions\\common.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2460566399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 43,
+            "name": "User scrolls to the bottom of the page",
+            "match": {
+              "location": "step-definitions\\navigation.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1033124400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "User clicks on next button",
+            "match": {
+              "location": "step-definitions\\navigation.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1739188200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "User clicks on previous button",
+            "match": {
+              "location": "step-definitions\\navigation.steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1742251499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 46,
+            "name": "User should see navigation completed successfully",
+            "match": {
+              "location": "step-definitions\\navigation.steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20372700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 123398199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 38
+          },
+          {
+            "name": "@yogesh",
+            "line": 38
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "product-search-and-cart-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Product Search and cart functionality",
+    "tags": [],
+    "uri": "features\\5_DemoblazeOrderPlacing.feature"
+  }
+]

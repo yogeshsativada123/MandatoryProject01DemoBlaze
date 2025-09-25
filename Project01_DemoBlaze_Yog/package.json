@@ -1,0 +1,32 @@
+{
+  "name": "project01_demoblaze_yog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --tags \"@test\"",
+    "test:tag": "cucumber-js --tags",
+    "test:headed": "cucumber-js --tags \"@test\" --world-parameters.headed=true",
+    "test:chrome": "cucumber-js --tags \"@test\" --world-parameters.browser=chromium",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "test:with-report": "cucumber-js --tags \"@test\" && npm run allure:generate"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.5.2",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^2.15.1",
+    "allure-playwright": "^3.4.1",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0"
+  }
+}
